@@ -1,0 +1,122 @@
+header {
+    background-color: bisque;
+    min-height: 124px;
+    min-width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.center {
+    display: flex;
+    gap: 40px;
+    border-radius: 12px;
+}
+
+.signs {
+    display: flex;
+    gap: 30px;
+}
+
+.logo {
+    min-width: 129px;
+    min-height: 42px;
+    background-color: cyan;
+    color: red;
+    display: flex;
+    align-items: center;
+    border-radius: 100px;
+}
+
+.housing {
+    min-width: 160px;
+    min-height: 63px;
+    background-color: cyan;
+    color: black;
+    display: flex;
+    align-items: center;
+    border-radius: 100px;
+}
+
+.impressions {
+    min-width: 160px;
+    min-height: 63px;
+    background-color: cyan;
+    color: black;
+    display: flex;
+    align-items: center;
+    border-radius: 100px;
+}
+
+.services {
+    min-width: 160px;
+    min-height: 63px;
+    background-color: cyan;
+    color: black;
+    display: flex;
+    align-items: center;
+    border-radius: 100px;
+}
+
+.nn {
+    min-width: 107px;
+    min-height: 47px;
+    background-color: cyan;
+    color: black;
+}
+
+.container {
+    background-color: red;
+    min-width: 740px;
+    max-width: 840px;
+    min-height: 84px;
+    max-height: 94px;
+    margin: 32px auto;
+    display: flex;
+    gap: 10px;
+}
+
+.search-direction {
+    min-width: 220px;
+    min-height: 82px;
+    background-color: cyan;
+    color: black;
+    display: flex;
+    align-items: center;
+}
+
+.data-time {
+    min-width: 220px;
+    min-height: 82px;
+    background-color: cyan;
+    color: black;
+    display: flex;
+    align-items: center;
+}
+
+.residents {
+    min-width: 220px;
+    min-height: 82px;
+    background-color: cyan;
+    color: black;
+    display: flex;
+    align-items: center;
+}
+
+.search-icon {
+    min-width: 70px;
+    min-height: 70px;
+    background-color: red;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.description {
+    display: flex;
+}
+
+.location-cart {
+    display: flex;
+}
